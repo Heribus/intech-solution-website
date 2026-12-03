@@ -1,0 +1,13 @@
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+*.log
+*.tmp
+
+# ไฟล์เว็บเดิมที่เซฟมาจาก Google Sites และสำรองเก่า (ไม่ใช่ส่วนของเว็บใหม่)
+backup-*/
+img/INTECH Solutions.html
+img/INTECH Solutions_files/

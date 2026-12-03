@@ -1,0 +1,9 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+backup-*/
+*.log
+*.txt
+img/INTECH Solutions.html
+img/INTECH Solutions_files/
